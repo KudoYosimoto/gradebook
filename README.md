@@ -2,11 +2,14 @@
 
 [![tests](https://github.com/KudoYosimoto/gradebook/actions/workflows/test.yml/badge.svg)](https://github.com/KudoYosimoto/gradebook/actions/workflows/test.yml)
 
-Система учёта успеваемости для деканата, преподавателей и студентов. Журнал оценок и отчёты. Next.js 16, React 19, SQLite.
-
-![Экран входа](docs/preview/login.png)
+Учёт оценок для деканата, преподавателя и студента. Next.js 16, React 19, SQLite.
 
 Справочники, назначения и оценки собраны в одном интерфейсе. У деканата, преподавателя и студента свои страницы, чужой адрес не открывается. Средний балл считается при выборке и в таблице не хранится.
+
+![Вход](docs/preview/login.png)
+![Обзор](docs/preview/Obzor.png)
+![Оценки студента](docs/preview/Ocenki.png)
+![Отчёты](docs/preview/Otchet.png)
 
 Смотреть код в таком порядке:
 
