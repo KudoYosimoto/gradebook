@@ -45,7 +45,7 @@ export default function Login() {
                     <div className="logo"> <Icon name="cap" /></div>
                     <div className="title">
                        <h1>Учет успеваемости</h1>
-                       <p className="subtitle">Информационная система деканата</p>
+                       <p className="subtitle">Деканат, преподаватель и студент</p>
                     </div>
                 </div>
                 <form onSubmit={(e) => { e.preventDefault(); submit(loginValue, password) }}>
